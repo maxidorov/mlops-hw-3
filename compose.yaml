@@ -1,0 +1,101 @@
+name: nimbus
+
+x-app: &app
+  image: nimbus-app:local
+  build: .
+  env_file: .env
+  environment: &app-env
+    DATABASE_URL: postgresql://nimbus:${POSTGRES_PASSWORD:-nimbus}@db:5432/nimbus
+    AGENT_CONFIG: ${CONFIG:-baseline}
+    FAULTS_ENABLED: ${FAULTS_ENABLED:-false}
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg17
+    environment:
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-nimbus}
+      POSTGRES_DB: nimbus
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nimbus -d nimbus"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  migrate:
+    <<: *app
+    command: python -m app.db
+    depends_on:
+      db:
+        condition: service_healthy
+
+  domain:
+    <<: *app
+    command: uvicorn app.domain_api:app --host 0.0.0.0 --port 8001
+    ports:
+      - "127.0.0.1:${DOMAIN_PORT:-8301}:8001"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health', timeout=3)"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  agent:
+    <<: *app
+    command: uvicorn app.agent_api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "127.0.0.1:${AGENT_PORT:-8300}:8000"
+    volumes:
+      - ./reports:/srv/reports  # сюда пишет make load
+    depends_on:
+      domain:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"]
+      interval: 3s
+      timeout: 6s
+      retries: 20
+
+  phoenix:
+    image: arizephoenix/phoenix:version-22.3.0
+    environment:
+      PHOENIX_WORKING_DIR: /mnt/data
+      # Вход отключён: порт открыт только на 127.0.0.1, а в трассах нет токенов и имён.
+      PHOENIX_ENABLE_AUTH: "false"
+    volumes:
+      - phoenix:/mnt/data
+    ports:
+      - "127.0.0.1:${PHOENIX_PORT:-6006}:6006"
+
+  tests:
+    <<: *app
+    profiles: ["test"]
+    command: pytest -q
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  eval:
+    <<: *app
+    profiles: ["eval"]
+    entrypoint: python -m evals.run
+    environment:
+      <<: *app-env
+      DATABASE_URL: postgresql://nimbus:${POSTGRES_PASSWORD:-nimbus}@db:5432/nimbus_eval
+      DOMAIN_URL: http://localhost:8001
+      FAULTS_ENABLED: "true"
+      ATTEMPTS: ${ATTEMPTS:-2}
+    volumes:
+      - ./reports:/srv/reports
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db:
+  phoenix:

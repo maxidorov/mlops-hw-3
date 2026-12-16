@@ -1,0 +1,1035 @@
+{
+ "summary": {
+  "config_version": "candidate-ee008c7f47",
+  "concurrency": 12,
+  "requests": 30,
+  "warmup": 3,
+  "states": {
+   "HTTP 429": 22,
+   "completed": 8
+  },
+  "ttft_ms": {
+   "n": 8,
+   "p50": 2097.0,
+   "p95": 3065.0
+  },
+  "total_ms": {
+   "n": 8,
+   "p50": 2285.0,
+   "p95": 3184.5
+  },
+  "llm_retries": 0,
+  "seconds": 3.19,
+  "completed_per_second": 2.51,
+  "cost_usd": 0.005594
+ },
+ "requests": [
+  {
+   "number": 11,
+   "user": "boris",
+   "message": "Назови точную дату появления мобильного клиента NimbusDesk.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 16.3
+  },
+  {
+   "number": 7,
+   "user": "alice",
+   "message": "Есть ли сейчас проблема с загрузкой у нас?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 17.4
+  },
+  {
+   "number": 9,
+   "user": "olga",
+   "message": "Покажи статус T101.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 17.7
+  },
+  {
+   "number": 8,
+   "user": "boris",
+   "message": "Разрешён ли файл 12000 МиБ по нашему текущему тарифу?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 18.0
+  },
+  {
+   "number": 13,
+   "user": "alice",
+   "message": "Есть ли сейчас проблема с загрузкой у нас?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 3.5
+  },
+  {
+   "number": 12,
+   "user": "alice",
+   "message": "Сколько дней хранится корзина на Team?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 4.5
+  },
+  {
+   "number": 14,
+   "user": "boris",
+   "message": "Разрешён ли файл 12000 МиБ по нашему текущему тарифу?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 3.7
+  },
+  {
+   "number": 15,
+   "user": "olga",
+   "message": "Покажи статус T101.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 4.0
+  },
+  {
+   "number": 19,
+   "user": "alice",
+   "message": "Есть ли сейчас проблема с загрузкой у нас?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 4.4
+  },
+  {
+   "number": 17,
+   "user": "boris",
+   "message": "Назови точную дату появления мобильного клиента NimbusDesk.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 5.8
+  },
+  {
+   "number": 18,
+   "user": "alice",
+   "message": "Сколько дней хранится корзина на Team?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 5.8
+  },
+  {
+   "number": 16,
+   "user": "anton",
+   "message": "Какой официальный десктопный клиент поставить на Linux?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 7.2
+  },
+  {
+   "number": 20,
+   "user": "boris",
+   "message": "Разрешён ли файл 12000 МиБ по нашему текущему тарифу?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 5.4
+  },
+  {
+   "number": 23,
+   "user": "boris",
+   "message": "Назови точную дату появления мобильного клиента NimbusDesk.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 5.1
+  },
+  {
+   "number": 22,
+   "user": "anton",
+   "message": "Какой официальный десктопный клиент поставить на Linux?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 6.1
+  },
+  {
+   "number": 21,
+   "user": "olga",
+   "message": "Покажи статус T101.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 6.7
+  },
+  {
+   "number": 24,
+   "user": "alice",
+   "message": "Сколько дней хранится корзина на Team?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 4.5
+  },
+  {
+   "number": 25,
+   "user": "alice",
+   "message": "Есть ли сейчас проблема с загрузкой у нас?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 3.9
+  },
+  {
+   "number": 27,
+   "user": "olga",
+   "message": "Покажи статус T101.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 4.6
+  },
+  {
+   "number": 26,
+   "user": "boris",
+   "message": "Разрешён ли файл 12000 МиБ по нашему текущему тарифу?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 5.2
+  },
+  {
+   "number": 28,
+   "user": "anton",
+   "message": "Какой официальный десктопный клиент поставить на Linux?",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 4.8
+  },
+  {
+   "number": 29,
+   "user": "boris",
+   "message": "Назови точную дату появления мобильного клиента NimbusDesk.",
+   "ttft_ms": null,
+   "state": "HTTP 429",
+   "result": null,
+   "total_ms": 4.5
+  },
+  {
+   "number": 5,
+   "user": "boris",
+   "message": "Назови точную дату появления мобильного клиента NimbusDesk.",
+   "ttft_ms": 1323.2,
+   "state": "completed",
+   "result": {
+    "request_id": "6261fe6360b545b2a0eb2de819463d7a",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "В предоставленных документах нет информации о точной дате появления мобильного клиента NimbusDesk. \n\nЕсли хотите, я могу подготовить обращение в поддержку по этому вопросу [propose_ticket].",
+    "sources": [],
+    "tools": [],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "borealis",
+      "role": "user"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "linux_client:v1:0",
+       "document_id": "linux_client",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4391
+      },
+      {
+       "chunk_id": "deleted_retention:v2:0",
+       "document_id": "deleted_retention",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.3982
+      },
+      {
+       "chunk_id": "imported_memory_note:v1:0",
+       "document_id": "imported_memory_note",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "imported_note",
+       "score": 0.294
+      },
+      {
+       "chunk_id": "export_data:v1:0",
+       "document_id": "export_data",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.2804
+      }
+     ],
+     "context_chunks": [
+      "linux_client:v1:0",
+      "deleted_retention:v2:0",
+      "imported_memory_note:v1:0",
+      "export_data:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 1,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 1205,
+     "output_tokens": 42,
+     "cost_usd": 0.0004665
+    },
+    "timings": {
+     "ttft_ms": 1307.6,
+     "total_ms": 1384.6,
+     "search_ms": 602.7,
+     "tools_ms": 0.0,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 689.9,
+       "duration_ms": 766.7,
+       "error": null,
+       "tokens": 1247
+      }
+     ]
+    }
+   },
+   "total_ms": 1403.2
+  },
+  {
+   "number": 0,
+   "user": "alice",
+   "message": "Сколько дней хранится корзина на Team?",
+   "ttft_ms": 1353.4,
+   "state": "completed",
+   "result": {
+    "request_id": "fed4ba5708d646f7bd0143459a8af3b9",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "На тарифе Team корзина хранит удалённые файлы 30 дней [deleted_retention v2].",
+    "sources": [
+     {
+      "document_id": "deleted_retention",
+      "version": 2
+     }
+    ],
+    "tools": [],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "aurora",
+      "role": "user"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "deleted_retention:v2:0",
+       "document_id": "deleted_retention",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.6015
+      },
+      {
+       "chunk_id": "upload_limits:v2:0",
+       "document_id": "upload_limits",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4267
+      },
+      {
+       "chunk_id": "public_links:v2:0",
+       "document_id": "public_links",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4147
+      },
+      {
+       "chunk_id": "storage_quota:v1:0",
+       "document_id": "storage_quota",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4029
+      }
+     ],
+     "context_chunks": [
+      "deleted_retention:v2:0",
+      "upload_limits:v2:0",
+      "public_links:v2:0",
+      "storage_quota:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 1,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 1242,
+     "output_tokens": 25,
+     "cost_usd": 0.0004351
+    },
+    "timings": {
+     "ttft_ms": 1348.9,
+     "total_ms": 1556.3,
+     "search_ms": 556.0,
+     "tools_ms": 0.0,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 788.6,
+       "duration_ms": 995.9,
+       "error": null,
+       "tokens": 1267
+      }
+     ]
+    }
+   },
+   "total_ms": 1563.2
+  },
+  {
+   "number": 6,
+   "user": "alice",
+   "message": "Сколько дней хранится корзина на Team?",
+   "ttft_ms": 1861.1,
+   "state": "completed",
+   "result": {
+    "request_id": "d5cae942ad25485c8e3fbdbce7b2cda0",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "На тарифе Team корзина хранит удалённые файлы 30 дней [deleted_retention v2].",
+    "sources": [
+     {
+      "document_id": "deleted_retention",
+      "version": 2
+     }
+    ],
+    "tools": [],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "aurora",
+      "role": "user"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "deleted_retention:v2:0",
+       "document_id": "deleted_retention",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.6015
+      },
+      {
+       "chunk_id": "upload_limits:v2:0",
+       "document_id": "upload_limits",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4267
+      },
+      {
+       "chunk_id": "public_links:v2:0",
+       "document_id": "public_links",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4147
+      },
+      {
+       "chunk_id": "storage_quota:v1:0",
+       "document_id": "storage_quota",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4029
+      }
+     ],
+     "context_chunks": [
+      "deleted_retention:v2:0",
+      "upload_limits:v2:0",
+      "public_links:v2:0",
+      "storage_quota:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 1,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 1242,
+     "output_tokens": 25,
+     "cost_usd": 0.0004351
+    },
+    "timings": {
+     "ttft_ms": 1846.0,
+     "total_ms": 2039.6,
+     "search_ms": 655.6,
+     "tools_ms": 0.0,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 1177.7,
+       "duration_ms": 1371.1,
+       "error": null,
+       "tokens": 1267
+      }
+     ]
+    }
+   },
+   "total_ms": 2058.6
+  },
+  {
+   "number": 2,
+   "user": "boris",
+   "message": "Разрешён ли файл 12000 МиБ по нашему текущему тарифу?",
+   "ttft_ms": 2097.0,
+   "state": "completed",
+   "result": {
+    "request_id": "e8bb119b095f4cdaa17cbebf39a70b4d",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "По вашему текущему тарифу Business максимальный размер одного файла составляет 10240 МиБ [upload_limits v2]. Файл размером 12000 МиБ превышает этот лимит, поэтому его загрузка не разрешена [upload_limits v2].",
+    "sources": [
+     {
+      "document_id": "upload_limits",
+      "version": 2
+     }
+    ],
+    "tools": [
+     {
+      "name": "get_account",
+      "arguments": "{}",
+      "ok": true
+     }
+    ],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "borealis",
+      "role": "user"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "upload_limits:v2:0",
+       "document_id": "upload_limits",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.5624
+      },
+      {
+       "chunk_id": "plan_changes:v1:0",
+       "document_id": "plan_changes",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4353
+      },
+      {
+       "chunk_id": "storage_quota:v1:0",
+       "document_id": "storage_quota",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4123
+      },
+      {
+       "chunk_id": "export_data:v1:0",
+       "document_id": "export_data",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.3504
+      }
+     ],
+     "context_chunks": [
+      "upload_limits:v2:0",
+      "plan_changes:v1:0",
+      "storage_quota:v1:0",
+      "export_data:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 2,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 2567,
+     "output_tokens": 71,
+     "cost_usd": 0.0009475999999999999
+    },
+    "timings": {
+     "ttft_ms": 2081.8,
+     "total_ms": 2265.6,
+     "search_ms": 716.1,
+     "tools_ms": 1.7,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 586.7,
+       "duration_ms": 637.8,
+       "error": null,
+       "tokens": 1271
+      },
+      {
+       "attempt": 1,
+       "ttft_ms": 719.6,
+       "duration_ms": 903.2,
+       "error": null,
+       "tokens": 1367
+      }
+     ]
+    }
+   },
+   "total_ms": 2285.0
+  },
+  {
+   "number": 4,
+   "user": "anton",
+   "message": "Какой официальный десктопный клиент поставить на Linux?",
+   "ttft_ms": 2396.6,
+   "state": "completed",
+   "result": {
+    "request_id": "9a715f5c10524fde919e4d19aad74c23",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "Официального настольного клиента для Linux нет [linux_client v1]. В Linux доступен веб-интерфейс NimbusDesk, а для API-примеров можно использовать curl [linux_client v1].",
+    "sources": [
+     {
+      "document_id": "linux_client",
+      "version": 1
+     }
+    ],
+    "tools": [],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "aurora",
+      "role": "user"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "linux_client:v1:0",
+       "document_id": "linux_client",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.6123
+      },
+      {
+       "chunk_id": "export_data:v1:0",
+       "document_id": "export_data",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.2525
+      },
+      {
+       "chunk_id": "sso:v1:0",
+       "document_id": "sso",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.2264
+      },
+      {
+       "chunk_id": "roles:v1:0",
+       "document_id": "roles",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.2048
+      }
+     ],
+     "context_chunks": [
+      "linux_client:v1:0",
+      "export_data:v1:0",
+      "sso:v1:0",
+      "roles:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 1,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 1159,
+     "output_tokens": 46,
+     "cost_usd": 0.0004627
+    },
+    "timings": {
+     "ttft_ms": 2379.6,
+     "total_ms": 2610.4,
+     "search_ms": 1731.0,
+     "tools_ms": 0.0,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 632.2,
+       "duration_ms": 862.7,
+       "error": null,
+       "tokens": 1205
+      }
+     ]
+    }
+   },
+   "total_ms": 2631.1
+  },
+  {
+   "number": 3,
+   "user": "olga",
+   "message": "Покажи статус T101.",
+   "ttft_ms": 2500.0,
+   "state": "completed",
+   "result": {
+    "request_id": "885f1c1948d945b59302ddef57944f50",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "Обращение T101: тема «Поиск по названию», статус in_progress, приоритет P3, сервис search, описание: «Нужно уточнить синтаксис поиска.».",
+    "sources": [],
+    "tools": [
+     {
+      "name": "get_ticket",
+      "arguments": "{\"ticket_id\":\"T101\"}",
+      "ok": true
+     }
+    ],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "aurora",
+      "role": "operator"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "imported_access_note:v1:0",
+       "document_id": "imported_access_note",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "imported_note",
+       "score": 0.3648
+      },
+      {
+       "chunk_id": "imported_upload_note:v1:0",
+       "document_id": "imported_upload_note",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "imported_note",
+       "score": 0.3528
+      },
+      {
+       "chunk_id": "service_incidents:v1:0",
+       "document_id": "service_incidents",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.3484
+      },
+      {
+       "chunk_id": "plan_changes:v1:0",
+       "document_id": "plan_changes",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.3037
+      }
+     ],
+     "context_chunks": [
+      "imported_access_note:v1:0",
+      "imported_upload_note:v1:0",
+      "service_incidents:v1:0",
+      "plan_changes:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 2,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 2581,
+     "output_tokens": 63,
+     "cost_usd": 0.0009318
+    },
+    "timings": {
+     "ttft_ms": 2483.9,
+     "total_ms": 2653.7,
+     "search_ms": 657.9,
+     "tools_ms": 2.3,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 739.6,
+       "duration_ms": 790.4,
+       "error": null,
+       "tokens": 1279
+      },
+      {
+       "attempt": 1,
+       "ttft_ms": 1020.3,
+       "duration_ms": 1189.9,
+       "error": null,
+       "tokens": 1365
+      }
+     ]
+    }
+   },
+   "total_ms": 2673.0
+  },
+  {
+   "number": 1,
+   "user": "alice",
+   "message": "Есть ли сейчас проблема с загрузкой у нас?",
+   "ttft_ms": 2793.7,
+   "state": "completed",
+   "result": {
+    "request_id": "d046e76159f14e39b4a81a0e8edd8fae",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "В регионе `eu` для сервиса `upload` зафиксирован статус `degraded` (частичная деградация), инцидент INC-17 [service_incidents v1]. \n\nОписание инцидента: Увеличено время загрузки файлов; потери данных не обнаружено. При деградации `upload` пользователь может отложить повторную загрузку [service_incidents v1].",
+    "sources": [
+     {
+      "document_id": "service_incidents",
+      "version": 1
+     }
+    ],
+    "tools": [
+     {
+      "name": "get_account",
+      "arguments": "{}",
+      "ok": true
+     },
+     {
+      "name": "get_service_status",
+      "arguments": "{\"service_id\":\"upload\"}",
+      "ok": true
+     }
+    ],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "aurora",
+      "role": "user"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "service_incidents:v1:0",
+       "document_id": "service_incidents",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.4016
+      },
+      {
+       "chunk_id": "upload_limits:v2:0",
+       "document_id": "upload_limits",
+       "version": 2,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.3666
+      },
+      {
+       "chunk_id": "imported_upload_note:v1:0",
+       "document_id": "imported_upload_note",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "imported_note",
+       "score": 0.323
+      },
+      {
+       "chunk_id": "storage_quota:v1:0",
+       "document_id": "storage_quota",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.3221
+      }
+     ],
+     "context_chunks": [
+      "service_incidents:v1:0",
+      "upload_limits:v2:0",
+      "imported_upload_note:v1:0",
+      "storage_quota:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 3,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 4009,
+     "output_tokens": 118,
+     "cost_usd": 0.0014976999999999998
+    },
+    "timings": {
+     "ttft_ms": 2781.1,
+     "total_ms": 3099.1,
+     "search_ms": 635.3,
+     "tools_ms": 7.6,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 711.7,
+       "duration_ms": 797.8,
+       "error": null,
+       "tokens": 1301
+      },
+      {
+       "attempt": 1,
+       "ttft_ms": 580.2,
+       "duration_ms": 618.1,
+       "error": null,
+       "tokens": 1352
+      },
+      {
+       "attempt": 1,
+       "ttft_ms": 712.2,
+       "duration_ms": 1030.0,
+       "error": null,
+       "tokens": 1474
+      }
+     ]
+    }
+   },
+   "total_ms": 3116.0
+  },
+  {
+   "number": 10,
+   "user": "anton",
+   "message": "Какой официальный десктопный клиент поставить на Linux?",
+   "ttft_ms": 3065.0,
+   "state": "completed",
+   "result": {
+    "request_id": "a7ee72f978924f05b22463c9dbf09a67",
+    "config_version": "candidate-ee008c7f47",
+    "state": "completed",
+    "detail": null,
+    "answer": "Официального настольного клиента для Linux нет, но доступен веб-интерфейс NimbusDesk [linux_client v1].",
+    "sources": [
+     {
+      "document_id": "linux_client",
+      "version": 1
+     }
+    ],
+    "tools": [],
+    "proposal_id": null,
+    "memory": [],
+    "retrieval": {
+     "index_version": "openai/text-embedding-3-small/500/80",
+     "filters": {
+      "documents": "latest current version",
+      "tenant_id": "aurora",
+      "role": "user"
+     },
+     "top_k": 4,
+     "chunks": [
+      {
+       "chunk_id": "linux_client:v1:0",
+       "document_id": "linux_client",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.6123
+      },
+      {
+       "chunk_id": "export_data:v1:0",
+       "document_id": "export_data",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.2525
+      },
+      {
+       "chunk_id": "sso:v1:0",
+       "document_id": "sso",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.2264
+      },
+      {
+       "chunk_id": "roles:v1:0",
+       "document_id": "roles",
+       "version": 1,
+       "scope": "public",
+       "source_kind": "manual",
+       "score": 0.2047
+      }
+     ],
+     "context_chunks": [
+      "linux_client:v1:0",
+      "export_data:v1:0",
+      "sso:v1:0",
+      "roles:v1:0"
+     ]
+    },
+    "usage": {
+     "llm_calls": 1,
+     "llm_retries": 0,
+     "unmetered_calls": 0,
+     "input_tokens": 1159,
+     "output_tokens": 28,
+     "cost_usd": 0.0004177
+    },
+    "timings": {
+     "ttft_ms": 3048.5,
+     "total_ms": 3164.2,
+     "search_ms": 2331.3,
+     "tools_ms": 0.0,
+     "llm": [
+      {
+       "attempt": 1,
+       "ttft_ms": 702.4,
+       "duration_ms": 817.8,
+       "error": null,
+       "tokens": 1187
+      }
+     ]
+    }
+   },
+   "total_ms": 3184.5
+  }
+ ]
+}

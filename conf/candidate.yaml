@@ -1,0 +1,38 @@
+name: candidate
+
+model:
+  name: google/gemini-3.5-flash-lite
+  temperature: 0
+  max_output_tokens: 600
+
+embeddings:
+  name: openai/text-embedding-3-small
+
+search:
+  chunk_size: 500
+  chunk_overlap: 80
+  top_k: 4
+  context_chars: 4000
+
+history:
+  max_exchanges: 6
+  max_chars: 3000
+
+memory:
+  top_k: 5
+
+prompts:
+  system: prompts/system_v2.md
+
+timeouts:
+  llm_seconds: 30
+  tool_seconds: 5
+  request_seconds: 60
+
+budgets:
+  max_llm_calls: 6
+  max_tool_calls: 8
+  max_input_chars: 24000
+  max_parallel_requests: 8
+  llm_retries: 2
+  tool_retries: 1

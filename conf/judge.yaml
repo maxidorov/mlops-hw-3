@@ -1,0 +1,3 @@
+model: anthropic/claude-haiku-5.5  # температуру эта модель не принимает
+max_output_tokens: 2000
+prompt: prompts/judge_v1.md
